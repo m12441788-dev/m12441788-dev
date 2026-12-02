@@ -1,9 +1,13 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
 
-<p>Welcome to my page! <br/> I'm <b>Mohamed Ehab</b>, a Flutter Developer &amp; YouTube Content Creator sharing mobile development tips, clean architectures, and practical tutorials.</p>
+<p>Welcome to my page! <br/> I'm <b>Mo El Shafei</b>, a Programmer &amp; Developer learning and building with <b>C++</b>, <b>HTML</b>, <b>CSS</b>, and <b>Java</b>.</p>
 
-<h3>Things I code with</h3>
+<h3>Things I'm learning &amp; coding with</h3>
 <p>
+  <img alt="C++" src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img alt="HTML" src="https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img alt="CSS" src="https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
   <img alt="Flutter" src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
   <img alt="Dart" src="https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
   <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
@@ -74,6 +78,6 @@
 </p>
 
 ------------
-<p align="center">Built with ❤️ by <b>Mohamed Ehab</b> — Flutter Developer &amp; YouTube Creator</p>
+<p align="center">Built with ❤️ by <b>Mo El Shafei</b> — Programmer &amp; Developer</p>
 
 
